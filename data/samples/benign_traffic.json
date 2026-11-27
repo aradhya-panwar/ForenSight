@@ -1,0 +1,80 @@
+[
+  {
+    "timestamp": "2026-10-26T10:00:05Z",
+    "source_ip": "10.0.1.25",
+    "destination_ip": "10.0.1.5",
+    "source_port": 51234,
+    "destination_port": 443,
+    "protocol": "TCP",
+    "service": "HTTPS",
+    "event_type": "network_connection",
+    "status": "success",
+    "user": null,
+    "message": "Outbound HTTPS connection established"
+  },
+  {
+    "timestamp": "2026-10-26T10:02:11Z",
+    "source_ip": "10.0.1.30",
+    "destination_ip": "10.0.1.1",
+    "source_port": 49182,
+    "destination_port": 53,
+    "protocol": "UDP",
+    "service": "DNS",
+    "event_type": "dns_query",
+    "status": "success",
+    "user": null,
+    "message": "Standard DNS resolution query for internal service"
+  },
+  {
+    "timestamp": "2026-10-26T10:05:00Z",
+    "source_ip": "10.0.1.50",
+    "destination_ip": "10.0.1.10",
+    "source_port": 54210,
+    "destination_port": 22,
+    "protocol": "TCP",
+    "service": "SSH",
+    "event_type": "auth_attempt",
+    "status": "failure",
+    "user": "alice",
+    "message": "SSH password verification failed (single typo)"
+  },
+  {
+    "timestamp": "2026-10-26T10:05:15Z",
+    "source_ip": "10.0.1.50",
+    "destination_ip": "10.0.1.10",
+    "source_port": 54212,
+    "destination_port": 22,
+    "protocol": "TCP",
+    "service": "SSH",
+    "event_type": "auth_attempt",
+    "status": "success",
+    "user": "alice",
+    "message": "Accepted publickey for alice from 10.0.1.50 port 54212 ssh2"
+  },
+  {
+    "timestamp": "2026-10-26T10:15:30Z",
+    "source_ip": "10.0.1.65",
+    "destination_ip": "10.0.1.10",
+    "source_port": 55100,
+    "destination_port": 22,
+    "protocol": "TCP",
+    "service": "SSH",
+    "event_type": "auth_attempt",
+    "status": "success",
+    "user": "bob",
+    "message": "Accepted publickey for bob from 10.0.1.65 port 55100 ssh2"
+  },
+  {
+    "timestamp": "2026-10-26T10:20:00Z",
+    "source_ip": "10.0.1.25",
+    "destination_ip": "10.0.1.5",
+    "source_port": 51240,
+    "destination_port": 443,
+    "protocol": "TCP",
+    "service": "HTTPS",
+    "event_type": "network_connection",
+    "status": "success",
+    "user": null,
+    "message": "Routine API telemetry push"
+  }
+]

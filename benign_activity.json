@@ -1,0 +1,63 @@
+
+[
+  {
+    "timestamp": "2026-10-27T10:00:00Z",
+    "source_ip": "192.168.1.25",
+    "destination_ip": "192.168.1.10",
+    "source_port": 51820,
+    "destination_port": 22,
+    "protocol": "TCP",
+    "service": "ssh",
+    "event_type": "authentication_success",
+    "username": "analyst",
+    "message": "Successful SSH login"
+  },
+  {
+    "timestamp": "2026-10-27T10:05:00Z",
+    "source_ip": "192.168.1.30",
+    "destination_ip": "192.168.1.10",
+    "source_port": 51821,
+    "destination_port": 22,
+    "protocol": "TCP",
+    "service": "ssh",
+    "event_type": "authentication_success",
+    "username": "admin",
+    "message": "Successful SSH login"
+  },
+  {
+    "timestamp": "2026-10-27T10:10:00Z",
+    "source_ip": "192.168.1.25",
+    "destination_ip": "192.168.1.20",
+    "source_port": 53000,
+    "destination_port": 443,
+    "protocol": "TCP",
+    "service": "https",
+    "event_type": "connection_success",
+    "username": null,
+    "message": "Normal HTTPS connection"
+  },
+  {
+    "timestamp": "2026-10-27T10:15:00Z",
+    "source_ip": "192.168.1.30",
+    "destination_ip": "192.168.1.20",
+    "source_port": 53001,
+    "destination_port": 443,
+    "protocol": "TCP",
+    "service": "https",
+    "event_type": "connection_success",
+    "username": null,
+    "message": "Normal HTTPS connection"
+  },
+  {
+    "timestamp": "2026-10-27T10:20:00Z",
+    "source_ip": "192.168.1.25",
+    "destination_ip": "192.168.1.10",
+    "source_port": 51822,
+    "destination_port": 22,
+    "protocol": "TCP",
+    "service": "ssh",
+    "event_type": "authentication_success",
+    "username": "analyst",
+    "message": "Successful SSH login"
+  }
+]
