@@ -1,8 +1,8 @@
-# CyberTrace — Security Incident Investigation Workspace
+# ForenSight — Security Incident Investigation Workspace
 
-**Tagline:** *Trace events. Understand attacks.*
+**Tagline:** *From fragmented security events to an explainable attack story.*
 
-CyberTrace is a cybersecurity investigation dashboard designed to reconstruct security incident timelines, detect suspicious activity from fragmented security logs, and provide explainable risk scoring.
+ForenSight is a cybersecurity investigation dashboard designed to reconstruct security incident timelines, detect suspicious activity from fragmented security logs, and provide explainable risk scoring.
 
 ## Core Capabilities
 - **Incident-Focused Split-Screen Workspace**: Centralized investigation workspace linking correlated incidents, chronological timelines, supporting alerts, and evidence.
@@ -29,7 +29,7 @@ pip install -r requirements.txt
 python3 -m pytest -v
 ```
 
-### 3. Launch CyberTrace Dashboard
+### 3. Launch ForenSight Dashboard
 ```bash
 python3 -m streamlit run app.py --server.port 8501
 ```
@@ -47,7 +47,7 @@ The core application works completely offline without an API key or external ser
    ```bash
    export GEMINI_MODEL="gemini-2.5-flash"
    ```
-4. In the CyberTrace dashboard under **Investigations**, select an incident and click **"Generate AI Report"**.
+4. In the ForenSight dashboard under **Investigations**, select an incident and click **"Generate AI Report"**.
 
 *Security Notice: The API key is read strictly from `os.environ` and is never logged, printed, or exposed in tooltips or user-facing metadata.*
 
@@ -60,4 +60,4 @@ The core application works completely offline without an API key or external ser
 - `forensight/scoring.py`: Transparent risk scoring with explainable factors.
 - `forensight/ioc.py`: Indicator of Compromise extraction & validation.
 - `forensight/llm/client.py`: Optional investigation client and structured report generator.
-- `app.py`: Streamlit analyst interface for CyberTrace.
+- `app.py`: Streamlit analyst interface for ForenSight.

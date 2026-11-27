@@ -1,10 +1,10 @@
-"""CyberTrace: Security Incident Investigation Workspace.
+"""ForenSight: Security Incident Investigation Workspace.
 
 Enterprise cybersecurity investigation console providing deterministic threat detection,
 MITRE ATT&CK mapping, chronological event reconstruction, IOC intelligence, and
 optional AI-assisted investigation.
 
-Tagline: Trace events. Understand attacks.
+Tagline: From fragmented security events to an explainable attack story.
 """
 from dotenv import load_dotenv
 
@@ -32,13 +32,13 @@ from forensight.schema import DetectionAlert, Incident, IOCRecord, SecurityEvent
 # Page configuration (No emojis in page icon)
 # ---------------------------------------------------------------------------
 st.set_page_config(
-    page_title="CyberTrace — Security Incident Investigation Workspace",
+    page_title="ForenSight — Security Incident Investigation Workspace",
     layout="wide",
     initial_sidebar_state="expanded",
 )
 
 # ---------------------------------------------------------------------------
-# Design system — CyberTrace Light Analyst Workspace Theme
+# Design system — ForenSight Light Analyst Workspace Theme
 # ---------------------------------------------------------------------------
 st.markdown(
     """
@@ -669,7 +669,7 @@ st.markdown(
 SAMPLES_DIR = Path(__file__).parent / "data" / "samples"
 SAMPLE_OPTIONS = {
     "Multi-Stage Incident (Recon + Brute-Force + Compromise)": SAMPLES_DIR / "multi_stage_incident.json",
-    "Multi-Source IP Attack Scenario (3 Correlated Incidents)": SAMPLES_DIR / "cybertrace_multi_attack_demo.json",
+    "Multi-Source IP Attack Scenario (3 Correlated Incidents)": SAMPLES_DIR / "forensight_multi_attack_demo.json",
     "SSH Brute-Force Attack": SAMPLES_DIR / "ssh_bruteforce.json",
     "Port Scan Reconnaissance": SAMPLES_DIR / "port_scan.json",
     "Benign Baseline Traffic (Zero False Positives)": SAMPLES_DIR / "benign_traffic.json",
@@ -678,7 +678,7 @@ SAMPLE_OPTIONS = {
 # ---------------------------------------------------------------------------
 # Visual Brand & Vector Line Icon (No Emojis)
 # ---------------------------------------------------------------------------
-CYBERTRACE_SVG = (
+FORENSIGHT_SVG = (
     '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" '
     'stroke="#087F8C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'
     '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>'
@@ -695,11 +695,11 @@ CYBERTRACE_SVG = (
 # ---------------------------------------------------------------------------
 st.sidebar.markdown(
     f'<div class="product-wordmark">'
-    f'<div class="icon">{CYBERTRACE_SVG}</div>'
-    f'<span class="name">CyberTrace</span>'
+    f'<div class="icon">{FORENSIGHT_SVG}</div>'
+    f'<span class="name">ForenSight</span>'
     f"</div>"
     f'<div class="product-tagline">Security Incident Investigation Workspace<br>'
-    f'<em>Trace events. Understand attacks.</em></div>',
+    f'<em>From fragmented security events to an explainable attack story.</em></div>',
     unsafe_allow_html=True,
 )
 
@@ -922,12 +922,12 @@ st.markdown(
       <div class="soc-header-content">
         <div>
           <div class="soc-title-row">
-            <h1 class="soc-title">CyberTrace</h1>
+            <h1 class="soc-title">ForenSight</h1>
             <span class="ingest-badge {badge_class}">{badge_prefix}: {display_label}</span>
           </div>
           <div class="soc-subtitle">
             Security Incident Investigation Workspace &nbsp;&bull;&nbsp;
-            <span class="soc-tagline">Trace events. Understand attacks.</span>
+            <span class="soc-tagline">From fragmented security events to an explainable attack story.</span>
           </div>
         </div>
       </div>
@@ -1773,7 +1773,7 @@ elif active_nav == "IOC Intelligence":
         st.download_button(
             label="Download IOC Feed (CSV)",
             data=csv_data,
-            file_name="cybertrace_ioc_feed.csv",
+            file_name="forensight_ioc_feed.csv",
             mime="text/csv",
             help="Download the currently available IOC records as a CSV file.",
         )
@@ -1843,7 +1843,7 @@ elif active_nav == "Response Guidance":
     _render_callout(
         "A response playbook is a structured set of recommended steps for investigating, containing, "
         "and reducing the risk of a security incident. Recommendations are advisory guidance for human "
-        "incident responders; CyberTrace does not execute automated containment or modify external systems.",
+        "incident responders; ForenSight does not execute automated containment or modify external systems.",
         "Incident Response Playbooks & Advisory Guidance",
     )
 

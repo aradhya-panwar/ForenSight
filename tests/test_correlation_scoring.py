@@ -357,15 +357,15 @@ def test_incident_risk_floor_policy_45_critical_explanation():
     assert "Incident risk classification set to CRITICAL to match the most severe" in floor_factors[0]["explanation"]
 
 
-def test_cybertrace_multi_attack_demo_pipeline():
-    """Verify the multi-source-IP dataset cybertrace_multi_attack_demo.json:
+def test_forensight_multi_attack_demo_pipeline():
+    """Verify the multi-source-IP dataset forensight_multi_attack_demo.json:
     - 203.0.113.50 (Port reconnaissance)
     - 198.51.100.77 (SSH brute-force)
     - 192.0.2.66 (Port probing followed by SSH compromise)
     - Benign background traffic (neutral, no alerts)
     """
-    demo_file = Path(__file__).parent.parent / "cybertrace_multi_attack_demo.json"
-    assert demo_file.exists(), "cybertrace_multi_attack_demo.json must exist"
+    demo_file = Path(__file__).parent.parent / "forensight_multi_attack_demo.json"
+    assert demo_file.exists(), "forensight_multi_attack_demo.json must exist"
 
     events = load_events_from_json(demo_file)
     assert len(events) >= 20
