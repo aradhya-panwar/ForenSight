@@ -80,6 +80,7 @@ Deterministic logic handles detection, correlation, and risk calculations. The L
 
 - Python 3.10 or later (use the version supported by the project dependencies).
 - pip
+- python-dotenv>=1.0.0
 
 ### 1. Clone the repository
 
